@@ -1,7 +1,7 @@
 # Hi there, I'm Madhav Zanwar! <img src="https://raw.githubusercontent.com/moit-bytes/Profile/main/Hi.gif" width="30px">
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1200&color=00F7FF&center=true&vCenter=true&width=700&lines=CNCF+%26+Meshery+Contributor;Go+%26+Cloud-Native+Developer;AIML+Student+%26+Builder;Problem+Solver" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1200&color=00F7FF&center=true&vCenter=true&width=700&lines=AIML+Student;Open+Source+Contributor;Hackathon+Builder;Problem+Solver" />
 </p>
 
 <p align="center">
@@ -14,49 +14,39 @@
   <a href="https://madhavzanwar.vercel.app/Madhav_Zanwar_Resume.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-View%20PDF-purple?style=flat&logo=googledocs&logoColor=white" alt="Resume" />
   </a>
-  <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3Amadhavzanwar+is%3Amerged" target="_blank">
-    <img src="https://img.shields.io/badge/Meshery%20(CNCF)-34%2B%20Merged%20PRs-00B39F?style=flat&logo=meshery&logoColor=white" alt="Meshery CNCF Contributions" />
-  </a>
 </p>
 
 ## About Me
 
 <img align="right" alt="About Me GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="350" height="300" />
 
-Hello! I'm **Madhav Zanwar**, a software engineering student and active open-source contributor in the **CNCF** ecosystem (**[Meshery](https://github.com/meshery/meshery)**), alongside building full-stack and AI/ML products.
+Hello! I'm **Madhav Zanwar**, an AI/ML student and open-source contributor who enjoys turning ideas into working products — from computer vision and research software to full-stack and cloud-native tools. I care most about building practical things that actually help people.
 
-- 🌊 **Open Source ([Meshery / CNCF](https://github.com/meshery)):** **34+ merged PRs** across `mesheryctl` (Go CLI), server-side validation & error handling, unit tests, and React/Next.js UI
-- 🔭 Building cloud-native tooling and practical full-stack / AI applications
-- 🌱 Growing deeper in **Go, Kubernetes, Distributed Systems, Python, and C++**
-- 🧠 Focused on clean engineering, automated testing, and code reviews
+- 🔭 Contributing to open-source organizations and building AI/ML & full-stack projects
+- 🌱 Working across **Python, Go, C++, TypeScript, and Cloud-Native tooling**
+- 🧠 Focused on **problem-solving, clean code, and testing**
 
 <br clear="right" />
 
 ---
 
-## 🌊 Open Source Organizations & Badges
+## 🌐 Open Source Contributions & Badges
+
+- **[KathiraveluLab (University of Alaska Anchorage)](https://github.com/KathiraveluLab)** — Contributed to **[DREAMS](https://github.com/KathiraveluLab/DREAMS)** (perceptual dHash near-duplicate filtering, narrative & cache-status graphs, `EmotionTimeline` metadata handling, BLIP keyword extraction) and **[Diomede](https://github.com/KathiraveluLab/Diomede)** (DICOM tooling, Locust load tests, and CI workflows).
+- **[Meshery (CNCF)](https://github.com/meshery/meshery)** — Contributor across `mesheryctl` (Go CLI), server validation, automated tests, and React/Next.js UI.
+- **[The PEcAn Project](https://github.com/PecanProject/pecan)** — Bug fixes and reliability improvements in R database tooling.
 
 <p align="center">
-  <a href="https://github.com/meshery" target="_blank">
-    <img src="https://img.shields.io/badge/Organization-Meshery%20(CNCF)-00B39F?style=for-the-badge&logo=meshery&logoColor=white" alt="Meshery Organization" />
-  </a>
-  <a href="https://github.com/layer5io" target="_blank">
-    <img src="https://img.shields.io/badge/Community-Layer5-00B39F?style=for-the-badge&logo=cncf&logoColor=white" alt="Layer5 Community" />
-  </a>
-  <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3Amadhavzanwar+is%3Amerged" target="_blank">
-    <img src="https://img.shields.io/badge/Merged%20PRs-34%2B%20in%20Meshery-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="34+ Merged PRs in Meshery" />
+  <a href="https://github.com/meshery/meshery" target="_blank">
+    <img src="https://img.shields.io/badge/CNCF-Meshery%20Contributor-00B39F?style=for-the-badge&logo=meshery&logoColor=white" alt="CNCF Meshery Contributor" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://badges.layer5.io" target="_blank">
-    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" width="135" />
+    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" width="125" />
   </a>
 </p>
-
-### 🔹 [Meshery (CNCF)](https://github.com/meshery/meshery) — Active Contributor
-- **34+ merged pull requests** spanning the **`mesheryctl`** Go CLI, backend API validation & nil-safety guards, Go/Vitest test coverage, and Next.js/React frontend fixes ([view merged PRs](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3Amadhavzanwar+is%3Amerged))
-- **Meshery Playground & Kanvas:** Earned the **Layer5 Design Pioneer** badge; designed and published the three-tier **`cloud-native-microservices-stack`** Kubernetes architecture
 
 ---
 
