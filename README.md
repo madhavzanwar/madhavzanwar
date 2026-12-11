@@ -46,6 +46,9 @@ Hello! I'm **Madhav Zanwar**, an AI/ML student and open-source contributor who e
   <a href="https://badges.layer5.io" target="_blank">
     <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" width="125" />
   </a>
+  <a href="https://cloud.layer5.io/user/58529c18-811d-4b02-b3b8-b1e103232c67?tab=badges&badge=certified-meshery-contributor" target="_blank">
+    <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" width="125" />
+  </a>
 </p>
 
 ---
