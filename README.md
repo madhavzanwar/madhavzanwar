@@ -30,26 +30,10 @@ Hello! I'm **Madhav Zanwar**, an AI/ML student and open-source contributor who e
 
 ---
 
-## 🌐 Open Source Contributions & Badges
+## 🌐 Open Source Contributions
 
 - **[KathiraveluLab (University of Alaska Anchorage)](https://github.com/KathiraveluLab)** — Contributed to **[DREAMS](https://github.com/KathiraveluLab/DREAMS)** (perceptual dHash near-duplicate filtering, narrative & cache-status graphs, `EmotionTimeline` metadata handling, BLIP keyword extraction) and **[Diomede](https://github.com/KathiraveluLab/Diomede)** (DICOM tooling, Locust load tests, and CI workflows).
-- **[Meshery (CNCF)](https://github.com/meshery/meshery)** — Contributor across `mesheryctl` (Go CLI), server validation, automated tests, and React/Next.js UI.
 - **[The PEcAn Project](https://github.com/PecanProject/pecan)** — Bug fixes and reliability improvements in R database tooling.
-
-<p align="center">
-  <a href="https://github.com/meshery/meshery" target="_blank">
-    <img src="https://img.shields.io/badge/CNCF-Meshery%20Contributor-00B39F?style=for-the-badge&logo=meshery&logoColor=white" alt="CNCF Meshery Contributor" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://badges.layer5.io" target="_blank">
-    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 Design Pioneer Badge" width="125" />
-  </a>
-  <a href="https://cloud.layer5.io/user/58529c18-811d-4b02-b3b8-b1e103232c67?tab=badges&badge=certified-meshery-contributor" target="_blank">
-    <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" width="125" />
-  </a>
-</p>
 
 ---
 
